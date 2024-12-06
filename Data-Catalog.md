@@ -10,5 +10,5 @@ Increment mode
 
 # Always-free
 Service limit
-- You can only create one metastore per tenancy.
+- You can only create one metastore per tenancy per region.
 - The current limit is 2 catalogs per tenancy per region.
